@@ -102,8 +102,9 @@ Hands-on experience with **infrastructure, DevOps and cybersecurity technologies
 ### 🌐 Networking
 
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Stormshield](https://img.shields.io/badge/Stormshield-005AA0?style=for-the-badge)
 
-**TCP/IP · DNS · DHCP · VLAN · VPN · Firewalls · Routing · OSPF · BGP**
+**TCP/IP · DNS · DHCP · VLAN · VPN · Firewalls · Routing · OSPF · BGP · Zero Trust**
 
 ### 💻 Programming & Scripting
 
