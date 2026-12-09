@@ -39,17 +39,18 @@ A CLI that lets an AI agent work on a project, or analyze a suspicious file or l
 **Technologies:**  
 `Python` `Docker Sandboxes` `mypy` `Ruff` `unittest` `GitHub Actions`
 
-**Status:** v0.6, pre-release · [Repository](https://github.com/Gemukii/secure-agent-sandbox)
+**Status:** v0.6, pre-release · only the `offline-analysis` profile has been validated against a real Docker Sandbox so far · [Repository](https://github.com/Gemukii/secure-agent-sandbox)
 
 ---
 
 ### [CyberWatch](https://github.com/Gemukii/CyberWatch)
 
-A cybersecurity watch that reads 12 sources every hour and posts only 2 to 4 articles a day to Discord, with immediate alerts when a product on your watchlist is under attack.
+A cybersecurity watch that reads 13 feeds and NVD, and posts only 2 to 4 articles a day to Discord, with immediate alerts when a product on your watchlist is under attack.
 
 - Ranks articles on facts rather than headlines: **CISA KEV**, **EPSS**, a product watchlist and readers' votes
 - Sends a follow-up alert when a CVE it already covered enters KEV, linking back to the original article
-- Runs hourly on GitHub Actions with no server and no database: Discord history is its only state, and it publishes nothing if that history can't be read
+- Runs on GitHub Actions with no server and no database: Discord history is its only state, and it publishes nothing if that history can't be read
+- Scheduled every hour, but GitHub's scheduler let only 3 or 4 runs a day through in November 2026; an external trigger is the documented fix
 - Treats article text as hostile: the AI model (Gemini, a local Ollama model, or none) only returns text, which is validated before it is published
 - Tested against a local stand-in for the Discord API, and documented with a threat model and architecture decision records
 
