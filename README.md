@@ -50,7 +50,7 @@ A cybersecurity watch that reads 13 feeds and NVD, and posts only 2 to 4 article
 - Ranks articles on facts rather than headlines: **CISA KEV**, **EPSS**, a product watchlist and readers' votes
 - Sends a follow-up alert when a CVE it already covered enters KEV, linking back to the original article
 - Runs on GitHub Actions with no server and no database: Discord history is its only state, and it publishes nothing if that history can't be read
-- Scheduled every hour, but GitHub's scheduler let only 3 or 4 runs a day through in November 2026; an external trigger is the documented fix
+- Scheduled twice an hour, but GitHub's scheduler let only 3 or 4 runs a day through in November 2026; an external trigger is the documented fix
 - Treats article text as hostile: the AI model (Gemini, a local Ollama model, or none) only returns text, which is validated before it is published
 - Tested against a local stand-in for the Discord API, and documented with a threat model and architecture decision records
 
